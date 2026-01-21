@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pinecone-client
+sentence-transformers
+langchain
+python-dotenv
+requests
+
+# Optional/commonly paired packages (uncomment if you need local LLMs)
+# transformers
+# torch
+# llama-cpp-python

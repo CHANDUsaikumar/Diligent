@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Personal AI Assistant - UI</title>
+</head>
+<body>
+  <h1>Personal AI Assistant</h1>
+  <div>
+    <h3>Health</h3>
+    <button id="healthBtn">Check Health</button>
+    <pre id="healthRes"></pre>
+  </div>
+
+  <script>
+    document.getElementById('healthBtn').addEventListener('click', async () => {
+      const res = await fetch('/health');
+      const data = await res.json();
+      document.getElementById('healthRes').innerText = JSON.stringify(data, null, 2);
+    });
+  </script>
+</body>
+</html>
